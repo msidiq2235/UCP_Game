@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d323bde559b3b1d429571548aeae82a8, type: 3}
+  m_Name: Maling_Kuat
+  m_EditorClassIdentifier: Assembly-CSharp::MalingData
+  namaMaling: Maling Kuat
+  kecepatan: 2.2
+  darah: 3
+  jumlahCurian: 20
+  waktuMencuri: 2.5
+  skor: 25
+  warna: {r: 1, g: 0, b: 1, a: 1}

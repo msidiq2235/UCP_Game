@@ -104,4 +104,10 @@ public class MalingAI : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+    public void SetData(MalingData dataBaru)
+    {
+        data = dataBaru;
+    }
+
 }
