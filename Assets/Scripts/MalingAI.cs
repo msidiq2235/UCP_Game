@@ -78,7 +78,11 @@ public class MalingAI : MonoBehaviour
                 if (timerMencuri <= 0f)
                 {
                     // Nanti di sini kurangi isi lumbung lewat GameManager
-                    Debug.Log("Lumbung dicuri!");
+                    int curian = data != null ? data.jumlahCurian : 10;
+                    if (GameManager.Instance != null)
+                    {
+                        GameManager.Instance.KurangiLumbung(curian);
+                    }
 
                     stateSekarang = State.Kabur;
                     agent.isStopped = false;
@@ -100,7 +104,12 @@ public class MalingAI : MonoBehaviour
         darahSaatIni--;
         if (darahSaatIni <= 0)
         {
-            // Nanti di sini tambah skor lewat GameManager
+            int dapatSkor = data != null ? data.skor : 10;
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.TambahSkor(dapatSkor);
+            }
+
             Destroy(gameObject);
         }
     }

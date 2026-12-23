@@ -32,5 +32,7 @@ public class Spawner : MonoBehaviour
 
         MalingAI malingBaru = Instantiate(malingPrefab, titik.position, Quaternion.identity);
         malingBaru.SetData(dataAcak);
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.MainkanKentongan();
     }
 }

@@ -75,6 +75,8 @@ public class PlayerController : MonoBehaviour
     {
         canThrow = false;
         Instantiate(sandalPrefab, throwPoint.position, throwPoint.rotation);
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.MainkanLempar();
         yield return new WaitForSeconds(cooldown);
         canThrow = true;
     }

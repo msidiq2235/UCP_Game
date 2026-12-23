@@ -26,6 +26,8 @@ public class Sandal : MonoBehaviour
             {
                 Destroy(other.gameObject);
             }
+            if (AudioManager.Instance != null)
+                AudioManager.Instance.MainkanKena();
             Destroy(gameObject);
         }
     }

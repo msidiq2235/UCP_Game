@@ -153,5 +153,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae002cdbcd0754149bd3e55ed28427de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sandal
-  speed: 15
+  speed: 10
   lifeTime: 2
