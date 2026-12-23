@@ -29,7 +29,6 @@ public class GameManager : MonoBehaviour
 
     private void Awake()
     {
-        MulaiGame();
         // Singleton: cuma boleh ada 1 GameManager yang hidup lintas scene
         if (Instance != null && Instance != this)
         {
@@ -103,8 +102,8 @@ public class GameManager : MonoBehaviour
             SaveBestScore();
         }
 
-        // Nanti pindah ke scene "Result"
-        Debug.Log(Menang ? "MENANG! Skor: " + Skor : "KALAH! Skor: " + Skor);
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Result");
     }
 
     private void SaveBestScore()
