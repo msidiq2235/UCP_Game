@@ -1,0 +1,24 @@
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody))]
+public class Sandal : MonoBehaviour
+{
+    [SerializeField] private float speed = 15f;
+    [SerializeField] private float lifeTime = 2f;
+
+    private void Start()
+    {
+        // Unity 2022 ke bawah: ganti linearVelocity jadi velocity
+        GetComponent<Rigidbody>().linearVelocity = transform.forward * speed;
+        Destroy(gameObject, lifeTime);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Maling"))
+        {
+            Destroy(other.gameObject);
+            Destroy(gameObject);
+        }
+    }
+}
