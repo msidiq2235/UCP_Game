@@ -17,7 +17,15 @@ public class Sandal : MonoBehaviour
     {
         if (other.CompareTag("Maling"))
         {
-            Destroy(other.gameObject);
+            MalingAI maling = other.GetComponent<MalingAI>();
+            if (maling != null)
+            {
+                maling.KenaSandal();
+            }
+            else
+            {
+                Destroy(other.gameObject);
+            }
             Destroy(gameObject);
         }
     }
