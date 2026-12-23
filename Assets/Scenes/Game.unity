@@ -638,9 +638,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f6a32548733244f41b8f485a3bcd28cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  sfxLempar: {fileID: 0}
-  sfxKena: {fileID: 0}
-  sfxKentongan: {fileID: 0}
+  sfxLempar: {fileID: 8300000, guid: e78e996838c4ee44997f4f58582a207c, type: 3}
+  sfxKena: {fileID: 8300000, guid: de742d0be835a334eba7a542f50fc203, type: 3}
+  sfxKentongan: {fileID: 8300000, guid: d6fdeef8fc852a044a8bc862f4ded3e3, type: 3}
 --- !u!82 &499842484
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1586,8 +1586,8 @@ Transform:
   m_GameObject: {fileID: 1417029242}
   serializedVersion: 2
   m_LocalRotation: {x: 0.005240502, y: 0.001731558, z: 0.0026088106, w: 0.9999814}
-  m_LocalPosition: {x: 0, y: 0.3, z: 0.45}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.002, y: -0.172, z: 0.445}
+  m_LocalScale: {x: 1, y: 1, z: 0.32558}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 232238934}
