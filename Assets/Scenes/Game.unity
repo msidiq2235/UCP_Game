@@ -155,7 +155,7 @@ MonoBehaviour:
   inputActions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
   moveSpeed: 6
   sandalPrefab: {fileID: 3736767142463465590, guid: 4a78f033e41e1ef41a51fdd85532062e, type: 3}
-  throwPoint: {fileID: 0}
+  throwPoint: {fileID: 917644451}
   cooldown: 0.4
 --- !u!54 &232238930
 Rigidbody:
@@ -505,7 +505,7 @@ GameObject:
   - component: {fileID: 838401480}
   m_Layer: 0
   m_Name: Cube
-  m_TagString: Untagged
+  m_TagString: Maling
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
