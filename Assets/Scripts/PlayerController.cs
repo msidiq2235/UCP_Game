@@ -49,8 +49,14 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        // Unity 2022 ke bawah: ganti linearVelocity jadi velocity
-        rb.linearVelocity = new Vector3(moveInput.x, 0f, moveInput.y) * moveSpeed;
+        if (moveInput.sqrMagnitude < 0.01f)
+        {
+            rb.linearVelocity = Vector3.zero;
+        }
+        else
+        {
+            rb.linearVelocity = new Vector3(moveInput.x, 0f, moveInput.y) * moveSpeed;
+        }
 
         // Batasi posisi Player biar nggak tembus pagar
         Vector3 pos = rb.position;
