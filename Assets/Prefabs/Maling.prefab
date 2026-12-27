@@ -150,7 +150,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MalingAI
   data: {fileID: 11400000, guid: 82cdab50e698f604ba7f997a8931ce18, type: 2}
-  jarakCuri: 3
+  jarakCuri: 1
 --- !u!1 &6187945436454703521
 GameObject:
   m_ObjectHideFlags: 0

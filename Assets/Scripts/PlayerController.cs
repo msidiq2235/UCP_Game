@@ -51,6 +51,12 @@ public class PlayerController : MonoBehaviour
     {
         // Unity 2022 ke bawah: ganti linearVelocity jadi velocity
         rb.linearVelocity = new Vector3(moveInput.x, 0f, moveInput.y) * moveSpeed;
+
+        // Batasi posisi Player biar nggak tembus pagar
+        Vector3 pos = rb.position;
+        pos.x = Mathf.Clamp(pos.x, -14f, 14f);
+        pos.z = Mathf.Clamp(pos.z, -14f, 14f);
+        rb.position = pos;
     }
 
     private void Aim()

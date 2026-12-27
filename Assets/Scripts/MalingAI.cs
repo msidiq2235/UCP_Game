@@ -12,11 +12,12 @@ public class MalingAI : MonoBehaviour
     }
 
     [SerializeField] private MalingData data;
-    [SerializeField] private float jarakCuri = 2.5f;
+    [SerializeField] private float jarakCuri = 1.5f;
 
     private NavMeshAgent agent;
     private Transform lumbung;
     private Vector3 titikSpawn;
+    private Vector3 titikTujuan;
     private State stateSekarang = State.Jalan;
     private int darahSaatIni;
     private float timerMencuri;
@@ -57,7 +58,12 @@ public class MalingAI : MonoBehaviour
 
         if (lumbung != null)
         {
-            agent.SetDestination(lumbung.position);
+            Collider lumbungCol = lumbung.GetComponent<Collider>();
+            titikTujuan = lumbungCol != null
+                ? lumbungCol.ClosestPoint(transform.position)
+                : lumbung.position;
+
+            agent.SetDestination(titikTujuan);
         }
     }
 
@@ -66,7 +72,7 @@ public class MalingAI : MonoBehaviour
         switch (stateSekarang)
         {
             case State.Jalan:
-                if (lumbung != null && Vector3.Distance(transform.position, lumbung.position) <= jarakCuri)
+                if (lumbung != null && Vector3.Distance(transform.position, titikTujuan) <= jarakCuri)
                 {
                     stateSekarang = State.Mencuri;
                     agent.isStopped = true;
@@ -77,7 +83,6 @@ public class MalingAI : MonoBehaviour
                 timerMencuri -= Time.deltaTime;
                 if (timerMencuri <= 0f)
                 {
-                    // Nanti di sini kurangi isi lumbung lewat GameManager
                     int curian = data != null ? data.jumlahCurian : 10;
                     if (GameManager.Instance != null)
                     {
@@ -118,5 +123,4 @@ public class MalingAI : MonoBehaviour
     {
         data = dataBaru;
     }
-
 }

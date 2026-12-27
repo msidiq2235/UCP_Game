@@ -13,6 +13,7 @@ public class ResultUI : MonoBehaviour
         if (GameManager.Instance == null) return;
 
         statusText.text = GameManager.Instance.Menang ? "MENANG!" : "KALAH!";
+        statusText.color = GameManager.Instance.Menang ? Color.yellow : Color.red;
         skorText.text = $"Skor: {GameManager.Instance.Skor}";
         bestScoreText.text = $"Best Score: {GameManager.Instance.BestScore}";
     }
